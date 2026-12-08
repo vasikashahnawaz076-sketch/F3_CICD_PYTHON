@@ -12,17 +12,17 @@ jobs:
        - name: Checkout repository code
          uses: actions/checkout@v4
 
-     steps:
+     
        - name: Set up Python 3.11
          uses: actions/setup-python@v5
          with:
           python-version: "3.11"
 
-     steps:
+    
        - name: Run Python script
          run: python app.py
 
-     steps:
+   
        - name: Run Unit Tests
          run: python -m unittest test_app.py
 
